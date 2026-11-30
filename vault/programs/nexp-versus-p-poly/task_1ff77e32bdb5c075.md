@@ -4,7 +4,7 @@ type: step
 program: "nexp-versus-p-poly"
 title: "Audit the uniform cost of choosing one hard prefix across growing size bounds"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/nexp-versus-p-poly/#step-task_1ff77e32bdb5c075"
 tags:
   - agihome/step
   - agihome/program/nexp-versus-p-poly
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Audit the uniform cost of choosing one hard prefix across growing size bounds
 
-Program: [[programs/nexp-versus-p-poly/index|NEXP versus P/poly]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/nexp-versus-p-poly/index|NEXP versus P/poly]] · Status: `verified` · Kind: `think` · Weight: 10
 
 ## Statement
 
